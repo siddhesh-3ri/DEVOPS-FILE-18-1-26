@@ -1,4 +1,5 @@
 !qad
 this is the content of text and this is inside he practice 
 hhhdhdhd
-
+ i am chnaging this file adhin after git init :
+change done by eccho command 
